@@ -4,9 +4,9 @@
 #
 #    pip-compile requirements.in
 #
-astroid==4.3.4
+astroid==4.4.2
     # via pylint
-black==26.10.1
+black==26.12.0
     # via -r requirements.in
 build==1.6.1
     # via pip-tools
@@ -16,17 +16,17 @@ click==8.5.1
     # via
     #   black
     #   pip-tools
-configupdater==4.1.1
+configupdater==4.2
     # via -r requirements.in
-coverage[toml]==7.17.5
+coverage[toml]==7.18.0
     # via pytest-cov
 dill==0.4.1
     # via pylint
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 execnet==2.1.2
     # via pytest-xdist
-filelock==4.3.2
+filelock==4.6.1
     # via
     #   python-discovery
     #   virtualenv
@@ -61,7 +61,7 @@ pathspec==1.1.1
     # via black
 pip-tools==7.7.0
     # via -r requirements.in
-platformdirs==4.14.9
+platformdirs==4.15.1
     # via
     #   black
     #   pylint
@@ -70,6 +70,7 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
+    #   pytest-xdist
 pre-commit==4.7.0
     # via -r requirements.in
 psutil==7.2.2
@@ -80,7 +81,7 @@ pyflakes==4.1.0
     # via flake8
 pygments==2.21.0
     # via pytest
-pylint==4.1.4
+pylint==4.2.0
     # via
     #   -r requirements.in
     #   pylint-junit
@@ -97,13 +98,13 @@ pytest==9.2.0
     #   pytest-xdist
 pytest-cov==7.1.0
     # via -r requirements.in
-pytest-xdist[psutil]==3.8.0
+pytest-xdist[psutil]==3.9.0
     # via -r requirements.in
-python-discovery==1.9.7
+python-discovery==1.9.14
     # via virtualenv
 pytokens==0.4.1
     # via black
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements.in
     #   pre-commit
@@ -115,7 +116,7 @@ tomli==2.5.0
     # via -r requirements.in
 tomlkit==0.15.3
     # via pylint
-virtualenv==21.15.14
+virtualenv==21.18.1
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
