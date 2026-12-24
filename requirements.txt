@@ -81,7 +81,7 @@ pyflakes==4.1.0
     # via flake8
 pygments==2.21.0
     # via pytest
-pylint==4.2.0
+pylint==4.2.1
     # via
     #   -r requirements.in
     #   pylint-junit
